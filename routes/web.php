@@ -6,6 +6,7 @@ use App\Http\Controllers\BookingController;
 
 use App\Http\Controllers\MatakuliahController;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\HomeController;
 
 use App\Http\Controllers\PegawaiController;
 
@@ -27,3 +28,5 @@ Route::get('/user/show/{username?}', [UserController::class, 'show']);
 
 Route::get('/matakuliah', [MatakuliahController::class, 'index']);
 Route::get('/matakuliah/show/{kode?}', [MatakuliahController::class, 'show']);
+
+Route::get('/home', [HomeController::class, 'index']);
