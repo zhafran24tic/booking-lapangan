@@ -8,18 +8,11 @@ class UserController extends Controller
 {
     public function index()
     {
- 
         $users = [
-            ["username" => "aji", "nama" => "Muhammad aji", "role" => "Admin"],
-            ["username" => "udin", "nama" => "udin Saputra", "role" => "Pelanggan"],
-            ["username" => "yahya", "nama" => "yahya Santoso", "role" => "Pelanggan"],
+            ['id' => 1, 'nama' => 'Andi', 'role' => 'Pelanggan'],
+            ['id' => 2, 'nama' => 'Budi', 'role' => 'Admin'],
         ];
 
-        return view('user.index', compact('users'));
-    }
-
-    public function show($username = null)
-    {
-        return view('user.show', compact('username'));
+        return view('user.index')->with('users', $users);
     }
 }

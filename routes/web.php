@@ -21,7 +21,6 @@ Route::get('/lapangan', [LapanganController::class, 'index']);
 Route::get('/lapangan/show/{nama?}', [LapanganController::class, 'show']);
 
 Route::get('/booking', [BookingController::class, 'index']);
-Route::get('/booking/show/{id?}', [BookingController::class, 'show']);
 
 Route::get('/user', [UserController::class, 'index']);
 Route::get('/user/show/{username?}', [UserController::class, 'show']);

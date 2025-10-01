@@ -8,18 +8,11 @@ class BookingController extends Controller
 {
     public function index()
     {
-        
-        $booking = [
-            ["id" => 1, "nama" => "aji", "lapangan" => "Padel A"],
-            ["id" => 2, "nama" => "cole", "lapangan" => "Padel B"],
-            ["id" => 3, "nama" => "palmer", "lapangan" => "Padel C"],
+        $bookings = [
+            ['id' => 1, 'nama' => 'Andi', 'lapangan' => 'Futsal', 'tanggal' => '2025-09-30'],
+            ['id' => 2, 'nama' => 'Budi', 'lapangan' => 'Basket', 'tanggal' => '2025-10-01'],
         ];
 
-        return view('booking.index', compact('booking'));
-    }
-
-    public function show($id = null)
-    {
-        return view('booking.show', compact('id'));
+        return view('booking.index', compact('bookings'));
     }
 }

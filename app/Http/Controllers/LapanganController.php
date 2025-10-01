@@ -8,15 +8,11 @@ class LapanganController extends Controller
 {
     public function index()
     {
-        return "Menampilkan daftar lapangan padel";
-    }
+        $lapangan = [
+            ['id' => 1, 'nama' => 'Lapangan Futsal', 'harga' => 150000],
+            ['id' => 2, 'nama' => 'Lapangan Basket', 'harga' => 200000],
+        ];
 
-    public function show($nama = null)
-    {
-        if ($nama) {
-            return "Anda mengakses lapangan $nama";
-        } else {
-            return "Masukkan nama lapangan!";
-        }
+        return view('lapangan.index', ['lapangan' => $lapangan]);
     }
 }
